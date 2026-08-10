@@ -88,47 +88,47 @@ print(humidity_corelation)
 
 #bar Temperature
 
-#governorate_names = governorate_avg_temp.index
-#temperature_values = governorate_avg_temp.values
-#plt.bar(governorate_names , temperature_values)
-#plt.title("Average Temperature per Governorate")
-#plt.ylabel("Temperature (C)")
-#plt.xticks(rotation = 90)
-#plt.show()
+governorate_names = governorate_avg_temp.index
+temperature_values = governorate_avg_temp.values
+plt.bar(governorate_names , temperature_values)
+plt.title("Average Temperature per Governorate")
+plt.ylabel("Temperature (C)")
+plt.xticks(rotation = 90)
+plt.show()
 
 #bar rain
 
-#governorate_Rain = governorate_avg_rain.index
-#rain_values = governorate_avg_rain.values
-#plt.bar(governorate_Rain  , rain_values )
-#plt.title("Average Rainfall per Governorate")
-#plt.ylabel("Rain (mm)")
-#plt.xticks(rotation = 90)
-#plt.show()
+governorate_Rain = governorate_avg_rain.index
+rain_values = governorate_avg_rain.values
+plt.bar(governorate_Rain  , rain_values )
+plt.title("Average Rainfall per Governorate")
+plt.ylabel("Rain (mm)")
+plt.xticks(rotation = 90)
+plt.show()
 
 
 
 
 #bar humidity
 
-#governorate_Humidity = governorate_avg_humidity.index
-#humidity_values = governorate_avg_humidity.values
-#plt.bar(governorate_Humidity  , humidity_values )
-#plt.title("Average Humidity per Governorate")
-#plt.ylabel("Humidity (%)")
-#plt.xticks(rotation = 90)
-#plt.show()
+governorate_Humidity = governorate_avg_humidity.index
+humidity_values = governorate_avg_humidity.values
+plt.bar(governorate_Humidity  , humidity_values )
+plt.title("Average Humidity per Governorate")
+plt.ylabel("Humidity (%)")
+plt.xticks(rotation = 90)
+plt.show()
 
 
 #line temperature
  
-#Temp_index = year_egypt_avg["Temperature"].index
-#Temp_values = year_egypt_avg["Temperature"].values
-#plt.plot(Temp_index , Temp_values)
-#plt.title("Temperature Trend in Egypt (2000 - 2025 )")
-#plt.ylabel("Temperature (C)")
-#plt.xticks(list(range(2000 , 2026 , 1)) , rotation = 90)
-#plt.show()
+Temp_index = year_egypt_avg["Temperature"].index
+Temp_values = year_egypt_avg["Temperature"].values
+plt.plot(Temp_index , Temp_values)
+plt.title("Temperature Trend in Egypt (2000 - 2025 )")
+plt.ylabel("Temperature (C)")
+plt.xticks(list(range(2000 , 2026 , 1)) , rotation = 90)
+plt.show()
 
 
 
@@ -136,13 +136,13 @@ print(humidity_corelation)
 
 #line rain
 
-#rain_index = year_egypt_avg["Rainfall"].index
-#rain_values = year_egypt_avg["Rainfall"].values
-#plt.plot(rain_index , rain_values)
-#plt.title("Rainfall Trend in Egypt (2000 - 2025 )")
-#plt.ylabel("Rain (mm)")
-#plt.xticks(list(range(2000 , 2026 , 1)) , rotation = 90)
-#plt.show()
+rain_index = year_egypt_avg["Rainfall"].index
+rain_values = year_egypt_avg["Rainfall"].values
+plt.plot(rain_index , rain_values)
+plt.title("Rainfall Trend in Egypt (2000 - 2025 )")
+plt.ylabel("Rain (mm)")
+plt.xticks(list(range(2000 , 2026 , 1)) , rotation = 90)
+plt.show()
 
 
 
